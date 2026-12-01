@@ -48,7 +48,7 @@
     <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
   </circle>
   <text x="48" y="32" font-family="Courier New, monospace" font-weight="bold" font-size="13" fill="#e3b459">LIVE CONTRIBUTION TRAJECTORY  //  ROLLING 12-MONTH TELEMETRY</text>
-  <text x="868" y="32" text-anchor="end" font-family="Courier New, monospace" font-weight="bold" font-size="12" fill="#cbb99d">3,009 ANNUAL COMMITS</text>
+  <text x="868" y="32" text-anchor="end" font-family="Courier New, monospace" font-weight="bold" font-size="12" fill="#cbb99d">2,996 ANNUAL COMMITS</text>
 
   <g stroke="#6e532e" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 4">
     <line x1="64" y1="62.0" x2="852" y2="62.0"/>
@@ -66,11 +66,11 @@
     <text x="54" y="220.0">0</text>
   </g>
 
-  <path d="M 68.0 214.7 C 103.5 214.7, 103.5 216.0, 138.9 216.0 C 174.4 216.0, 174.4 215.8, 209.8 215.8 C 245.3 215.8, 245.3 215.1, 280.7 215.1 C 316.2 215.1, 316.2 214.0, 351.6 214.0 C 387.1 214.0, 387.1 215.7, 422.5 215.7 C 458.0 215.7, 458.0 211.4, 493.5 211.4 C 528.9 211.4, 528.9 207.7, 564.4 207.7 C 599.8 207.7, 599.8 203.0, 635.3 203.0 C 670.7 203.0, 670.7 183.1, 706.2 183.1 C 741.6 183.1, 741.6 189.5, 777.1 189.5 C 812.5 189.5, 812.5 62.2, 848.0 62.2 L 848 216 L 68 216 Z" fill="url(#areaGrad)">
+  <path d="M 68.0 216.0 C 103.5 216.0, 103.5 215.8, 138.9 215.8 C 174.4 215.8, 174.4 215.1, 209.8 215.1 C 245.3 215.1, 245.3 214.0, 280.7 214.0 C 316.2 214.0, 316.2 215.7, 351.6 215.7 C 387.1 215.7, 387.1 211.4, 422.5 211.4 C 458.0 211.4, 458.0 207.7, 493.5 207.7 C 528.9 207.7, 528.9 203.0, 564.4 203.0 C 599.8 203.0, 599.8 183.1, 635.3 183.1 C 670.7 183.1, 670.7 189.5, 706.2 189.5 C 741.6 189.5, 741.6 62.0, 777.1 62.0 C 812.5 62.0, 812.5 216.0, 848.0 216.0 L 848 216 L 68 216 Z" fill="url(#areaGrad)">
     <animate attributeName="opacity" values="0.72;1;0.72" dur="4.5s" repeatCount="indefinite"/>
   </path>
 
-  <path d="M 68.0 214.7 C 103.5 214.7, 103.5 216.0, 138.9 216.0 C 174.4 216.0, 174.4 215.8, 209.8 215.8 C 245.3 215.8, 245.3 215.1, 280.7 215.1 C 316.2 215.1, 316.2 214.0, 351.6 214.0 C 387.1 214.0, 387.1 215.7, 422.5 215.7 C 458.0 215.7, 458.0 211.4, 493.5 211.4 C 528.9 211.4, 528.9 207.7, 564.4 207.7 C 599.8 207.7, 599.8 203.0, 635.3 203.0 C 670.7 203.0, 670.7 183.1, 706.2 183.1 C 741.6 183.1, 741.6 189.5, 777.1 189.5 C 812.5 189.5, 812.5 62.2, 848.0 62.2"
+  <path d="M 68.0 216.0 C 103.5 216.0, 103.5 215.8, 138.9 215.8 C 174.4 215.8, 174.4 215.1, 209.8 215.1 C 245.3 215.1, 245.3 214.0, 280.7 214.0 C 316.2 214.0, 316.2 215.7, 351.6 215.7 C 387.1 215.7, 387.1 211.4, 422.5 211.4 C 458.0 211.4, 458.0 207.7, 493.5 207.7 C 528.9 207.7, 528.9 203.0, 564.4 203.0 C 599.8 203.0, 599.8 183.1, 635.3 183.1 C 670.7 183.1, 670.7 189.5, 706.2 189.5 C 741.6 189.5, 741.6 62.0, 777.1 62.0 C 812.5 62.0, 812.5 216.0, 848.0 216.0"
         fill="none"
         stroke="url(#curveStroke)"
         stroke-width="3.5"
@@ -80,32 +80,33 @@
     <animate attributeName="stroke-dashoffset" from="960" to="0" dur="2.2s" fill="freeze"/>
   </path>
 
-  <circle cx="209.8" cy="215.8" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
-  <circle cx="280.7" cy="215.1" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
-  <circle cx="351.6" cy="214.0" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
-  <circle cx="422.5" cy="215.7" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
-  <circle cx="493.5" cy="211.4" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
-  <circle cx="564.4" cy="207.7" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
-  <circle cx="635.3" cy="203.0" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
-  <circle cx="706.2" cy="183.1" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
-  <circle cx="777.1" cy="189.5" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
+  <circle cx="138.9" cy="215.8" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
+  <circle cx="209.8" cy="215.1" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
+  <circle cx="280.7" cy="214.0" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
+  <circle cx="351.6" cy="215.7" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
+  <circle cx="422.5" cy="211.4" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
+  <circle cx="493.5" cy="207.7" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
+  <circle cx="564.4" cy="203.0" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
+  <circle cx="635.3" cy="183.1" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
+  <circle cx="706.2" cy="189.5" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
+  <circle cx="777.1" cy="62.0" r="4" fill="#d4a349" stroke="#171310" stroke-width="1.5"/>
 
-  <circle cx="848.0" cy="62.2" r="10" fill="none" stroke="#e0824d" stroke-width="1.5">
+  <circle cx="848.0" cy="216.0" r="10" fill="none" stroke="#e0824d" stroke-width="1.5">
     <animate attributeName="r" values="5;15;5" dur="2.2s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.95;0;0.95" dur="2.2s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="848.0" cy="62.2" r="5.5" fill="#f3d08a" stroke="#e0824d" stroke-width="2"/>
+  <circle cx="848.0" cy="216.0" r="5.5" fill="#f3d08a" stroke="#e0824d" stroke-width="2"/>
 
-  <rect x="710.0" y="46.2" width="128" height="22" rx="4" fill="#261e16" stroke="#e0824d" stroke-width="1"/>
-  <text x="774.0" y="61.2" text-anchor="middle" font-family="Courier New, monospace" font-weight="bold" font-size="11" fill="#f3d08a">NOV SURGE: 1,897</text>
+  <rect x="710.0" y="200.0" width="128" height="22" rx="4" fill="#261e16" stroke="#e0824d" stroke-width="1"/>
+  <text x="774.0" y="215.0" text-anchor="middle" font-family="Courier New, monospace" font-weight="bold" font-size="11" fill="#f3d08a">DEC SURGE: 0</text>
 
   <g font-family="Courier New, monospace" font-size="11" fill="#cbb99d" text-anchor="middle">
-    <text x="68.0" y="238">DEC 25</text>
-    <text x="209.8" y="238">FEB 26</text>
-    <text x="351.6" y="238">APR 26</text>
-    <text x="493.5" y="238">JUN 26</text>
-    <text x="635.3" y="238">AUG 26</text>
-    <text x="777.1" y="238">OCT 26</text>
-    <text x="848.0" y="238">NOV 26</text>
+    <text x="68.0" y="238">JAN 26</text>
+    <text x="209.8" y="238">MAR 26</text>
+    <text x="351.6" y="238">MAY 26</text>
+    <text x="493.5" y="238">JUL 26</text>
+    <text x="635.3" y="238">SEP 26</text>
+    <text x="777.1" y="238">NOV 26</text>
+    <text x="848.0" y="238">DEC 26</text>
   </g>
 </svg>
